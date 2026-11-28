@@ -122,6 +122,7 @@
 <circle class="pt" style="animation-delay:6.1s;animation-duration:3.2s" cx="772.0" cy="154.3" r="1.3" fill="#a5fbe6"/>
 <polygon points="783.4,188.4 790.3,186.3 794.8,189.0 787.9,191.1" fill="#11242c"/>
 <polygon points="798.8,189.3 805.7,187.2 810.2,189.9 803.3,192.0" fill="#11242c"/>
+<polygon points="814.2,190.1 821.1,188.0 825.6,190.7 818.7,192.8" fill="#11242c"/>
 <g class="gy" style="animation-delay:1.19s"><polygon points="712.5,187.9 717.0,190.6 717.0,168.6 712.5,165.9" fill="#072d28"/><polygon points="717.0,190.6 723.9,188.5 723.9,166.5 717.0,168.6" fill="#0a4039"/><polygon points="712.5,165.9 719.4,163.8 723.9,166.5 717.0,168.6" fill="#0e5a50"/><polygon points="712.5,165.9 719.4,163.8 723.9,166.5 717.0,168.6" fill="#ffffff" class="sh" style="animation-delay:10.02s"/></g>
 <polygon points="727.9,188.7 734.8,186.6 739.3,189.3 732.4,191.4" fill="#11242c"/>
 <polygon points="743.3,189.6 750.2,187.5 754.7,190.2 747.8,192.3" fill="#11242c"/>
@@ -487,9 +488,9 @@
 <polygon points="330.6,338.3 337.5,336.2 342.0,338.9 335.1,341.0" fill="#11242c"/>
 <g class="beam"><polygon points="287.1,193.0 339.6,224.9 339.6,344.9 287.1,313.0" fill="url(#beam27)"/><polygon points="281.5,314.8 292.7,311.3 345.2,343.2 334.0,346.6" fill="#3ee6c1" fill-opacity=".16"/><path d="M287.1,313.0 L339.6,344.9" stroke="#3ee6c1" stroke-opacity=".7"/></g>
 <g class="fi" style="animation-delay:2.2s"><path d="M392.4,217.7 V189.7" stroke="#ffb454" stroke-dasharray="2 2"/><circle cx="392.4" cy="217.7" r="2" fill="#ffb454"/><rect x="384.4" y="171.7" width="112.9" height="18" rx="3" fill="#080b10" stroke="#ffb454" stroke-opacity=".6"/><text x="392.4" y="184.7" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing=".8" fill="#ffb454">PEAK · 98  21 JAN</text></g>
-<circle class="ring" cx="813.8" cy="186.7" r="3" fill="none" stroke="#3ee6c1"/>
-<circle cx="813.8" cy="186.7" r="2.5" fill="#3ee6c1"/>
-<text x="813.8" y="176.7" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" letter-spacing=".8" fill="#3ee6c1">TODAY</text>
+<circle class="ring" cx="819.9" cy="190.4" r="3" fill="none" stroke="#3ee6c1"/>
+<circle cx="819.9" cy="190.4" r="2.5" fill="#3ee6c1"/>
+<text x="819.9" y="180.4" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" letter-spacing=".8" fill="#3ee6c1">TODAY</text>
 <text x="702" y="400" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" letter-spacing="1" fill="#4f5b6b">LESS</text>
 <rect x="734" y="391" width="11" height="11" rx="2" fill="#11242c"/>
 <rect x="750" y="391" width="11" height="11" rx="2" fill="#0e5a50"/>
